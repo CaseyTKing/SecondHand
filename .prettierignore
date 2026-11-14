@@ -1,0 +1,10 @@
+node_modules
+.expo
+dist
+coverage
+ios
+android
+supabase/.temp
+supabase/.branches
+package-lock.json
+docs/*.md

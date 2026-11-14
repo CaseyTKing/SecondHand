@@ -1,0 +1,31 @@
+# deps
+node_modules/
+
+# expo / native (Continuous Native Generation — never commit ios/android)
+.expo/
+dist/
+web-build/
+ios/
+android/
+*.jks
+*.p8
+*.p12
+*.key
+*.mobileprovision
+expo-env.d.ts
+
+# env — only .env.example is committed
+.env
+.env.*
+!.env.example
+
+# supabase
+supabase/.temp/
+supabase/.branches/
+
+# misc
+coverage/
+*.log
+.DS_Store
+*.tsbuildinfo
+.sentryclirc
